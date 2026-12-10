@@ -1,5 +1,5 @@
 这些照片风格文件来自EOS单反时代，EOS系列的无反相机也可以使用。
-（另：powershot V1也可以使用，但是需要使用Picture Style File Registration Tool而非下边的 EOS Utility 来导入）
+（另：PowerShot V1也可以使用，但是需要使用Picture Style File Registration Tool而非下边的 EOS Utility 来导入）
 
 这些相片风格不但可以导入相机做拍摄时使用直接出片，最重要的是相片后期处理时对不熟悉PS的各位色友来说是绝佳好帮手。
 前提是拍摄的相片是以raw格式拍摄保存的。
